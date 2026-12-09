@@ -7,7 +7,10 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "any",
   "background_color": "#101116",
   "theme_color": "#101116",
@@ -22,6 +25,12 @@
       "src": "/assest/images/xy-logo-sm.png",
       "sizes": "any",
       "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assest/icons/pwa-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
       "purpose": "any"
     }
   ]
