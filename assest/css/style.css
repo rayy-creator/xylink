@@ -41,6 +41,6 @@ body.cb::before,body.cb::after{display:none}
 .lk .arr{margin-left:auto;color:var(--mut);display:flex}
 .lk:hover{background:rgba(var(--g),.9)}
 .lk:active{transform:scale(.98)}
-footer{width:100%;margin-top:16px;padding-top:8px;padding-bottom:4px;display:flex;justify-content:center;align-items:center;flex:none}
+footer{width:100%;margin-top:auto;padding-top:20px;padding-bottom:8px;display:flex;justify-content:center;align-items:center;flex:none}
 footer .logo{height:30px;width:auto;max-width:100%;object-fit:contain;box-sizing:content-box;padding:8px 14px;background:#14171C;border-radius:12px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
