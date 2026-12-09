@@ -1,0 +1,37 @@
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;border-radius:0 0 var(--r) var(--r)}
+.top h2{flex:1;font-size:1.05rem;font-weight:600;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .logo{height:20px;padding:6px 10px;border-radius:10px}
+[data-theme=dark] .top .logo,[data-theme=dark] .auth .logo{background:transparent}
+.btn{font:inherit;font-weight:600;font-size:14px;color:var(--tx);height:40px;padding:0 14px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px;background:rgba(var(--g),.6);border:var(--bw) solid var(--bd)}
+.btn.p{background:var(--acc);color:#fff;border-color:transparent}
+.dr{position:fixed;inset:0 auto 0 0;width:270px;max-width:84vw;z-index:30;padding:calc(14px + env(safe-area-inset-top,0px)) 14px 14px;border-radius:0 var(--r) var(--r) 0;transform:translateX(-105%);transition:transform .28s;overflow-y:auto;display:flex;flex-direction:column;gap:2px;background:rgba(var(--g),.9)}
+.dr.open{transform:none}
+.nav{display:flex;align-items:center;gap:12px;width:100%;height:42px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--tx);font:500 14px var(--ff);text-align:left;cursor:pointer}
+.nav:hover,.ib:hover{background:color-mix(in srgb,var(--tx) 8%,transparent)}
+.nav.on{background:var(--acc);color:#fff}
+.th{padding:14px 4px 4px}.th>span{display:block;padding:0 8px 8px;font-size:12px;font-weight:600;color:var(--mut)}
+.seg{display:flex;gap:2px;padding:3px;border-radius:12px;background:color-mix(in srgb,var(--tx) 8%,transparent)}
+.seg button{flex:1;height:52px;border:0;border-radius:9px;background:none;color:var(--mut);font:500 12px var(--ff);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer}
+.seg button.on{background:rgb(var(--g));color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.sc{position:fixed;inset:0;z-index:25;background:rgba(20,23,28,.4);display:none}.sc.open{display:block}
+main{padding:16px;max-width:820px;margin:0 auto;display:grid;gap:14px}
+.card{padding:16px;display:grid;gap:12px}
+h3{font-size:15px;font-weight:600}
+label{display:grid;gap:4px;font-size:.85rem;color:var(--mut)}
+input,select{font:inherit;color:var(--tx);background:rgba(var(--g),.6);border:1px solid color-mix(in srgb,var(--tx) 18%,transparent);border-radius:10px;padding:9px 11px;width:100%;min-width:0}
+input[type=color]{padding:2px;height:40px}input[type=range]{padding:0}
+.trow{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.pnl{overflow:hidden}
+.rw{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px 14px}
+.rw+.rw{border-top:1px solid color-mix(in srgb,var(--tx) 10%,transparent)}
+.rw select{flex:0 0 120px;width:120px}.rw input{flex:1 1 140px}.grip{display:flex;cursor:grab}
+.ib{width:36px;height:36px;border:0;border-radius:10px;background:none;color:var(--tx);display:grid;place-items:center;cursor:pointer;flex:none}
+.ib[data-ok="1"]{width:auto;padding:0 10px;font-size:12px;font-weight:600}
+.sw{position:relative;width:40px;height:24px;border:0;border-radius:12px;background:color-mix(in srgb,var(--tx) 28%,transparent);padding:0;flex:none;cursor:pointer}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw[aria-checked=true]{background:var(--acc)}.sw[aria-checked=true]::after{transform:translateX(16px)}
+.bp{min-height:40px}.bp img,.bp video{max-width:100%;max-height:200px;border-radius:12px}
+.bar{display:flex;align-items:center;gap:8px}.bar i{height:8px;border-radius:4px;background:var(--acc);display:block}
+.tc{text-align:center;justify-items:center}
+.auth{display:grid;place-items:center;padding:16px}.auth form{width:100%;max-width:380px;justify-items:stretch}.auth .logo{justify-self:center;cursor:default}
+@media(min-width:900px){.dr{transform:none}body.nodr .dr{transform:translateX(-105%)}body:not(.nodr) main,body:not(.nodr) .top{margin-left:270px}.sc{display:none!important}}

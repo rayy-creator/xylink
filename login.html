@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><title>Masuk admin | XY LINK</title><link rel="icon" href="assets/icons/favicon.png"><link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&family=Nunito:wght@400;600;700&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700&family=Lora:wght@400;600;700&family=Bebas+Neue&family=Pacifico&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/admin.css"><script src="assets/js/app.js"></script></head>
+<body class="auth"><form id="f" class="card glass"><img class="logo" src="assets/images/xy-logo-sm.png" alt="XY"><h1>Masuk admin</h1><p id="hint" class="mut"></p>
+<label>Username<input id="u" autocomplete="username" required></label><label>Password<input id="p" type="password" autocomplete="current-password" minlength="8" required></label><p id="m" role="alert"></p><button class="btn p">Masuk</button><a class="mut" href="index.html">Kembali ke profil</a></form>
+<script>
+const SV=JSON.parse(localStorage.getItem('xy:pw')||'null'),m=$('#m');
+$('#hint').textContent=SV?'':'Pertama kali di browser ini: buat password admin (minimal 8 karakter).';
+$('#f').onsubmit=async e=>{e.preventDefault();const bad='Username atau password salah.';
+if($('#u').value.trim().toLowerCase()!=='rayy')return m.textContent=bad;const p=$('#p').value;
+if(!SV){const s=crypto.randomUUID();localStorage.setItem('xy:pw',JSON.stringify({s,h:await hash(p,s)}))}
+else if(await hash(p,SV.s)!==SV.h)return m.textContent=bad;
+sessionStorage.setItem('xy:auth','1');location.href='admin.html'};
+</script></body></html>
