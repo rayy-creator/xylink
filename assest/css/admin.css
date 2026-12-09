@@ -35,3 +35,6 @@ input[type=color]{padding:2px;height:40px}input[type=range]{padding:0}
 .tc{text-align:center;justify-items:center}
 .auth{display:grid;place-items:center;padding:16px}.auth form{width:100%;max-width:380px;justify-items:stretch}.auth .logo{justify-self:center;cursor:default}
 @media(min-width:900px){.dr{transform:none}body.nodr .dr{transform:translateX(-105%)}body:not(.nodr) main,body:not(.nodr) .top{margin-left:270px}.sc{display:none!important}}
+
+.admin-menu{position:fixed;right:18px;bottom:18px;z-index:24;width:48px;height:48px;border:1px solid var(--bd);border-radius:16px;background:rgba(var(--g),.72);color:var(--tx);box-shadow:0 8px 24px rgba(0,0,0,.2);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);cursor:pointer}
+.admin-menu::before{content:'☰';font-size:21px}
