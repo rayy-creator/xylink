@@ -41,5 +41,5 @@ body.cb::before,body.cb::after{display:none}
 .lk .arr{margin-left:auto;color:var(--mut);display:flex}
 .lk:hover{background:rgba(var(--g),.9)}
 .lk:active{transform:scale(.98)}
-footer{margin:auto auto 0;padding-top:24px}
+footer{width:100%;margin:auto auto 0;padding-top:24px;display:flex;justify-content:center;align-items:center}\nfooter .logo{display:block;width:100%;max-width:100%;height:auto;max-height:120px;object-fit:contain;padding:0;background:transparent;border-radius:0}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
